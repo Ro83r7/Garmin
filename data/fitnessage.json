@@ -3097,13 +3097,13 @@
  },
  "2026-11-29": {
   "achievable": 52.467414159960065,
-  "age": 54.76325392157104,
+  "age": 53.75075120966582,
   "chrono": 60,
   "components": {
    "bmi": {
     "improvementValue": 0.5,
     "lastMeasurementDate": "2026-09-13",
-    "potentialAge": 55.57848263855873,
+    "potentialAge": 54.60353203164425,
     "priority": 3,
     "stale": false,
     "targetValue": 22.0,
@@ -3119,7 +3119,7 @@
     "priority": 2,
     "stale": false,
     "targetValue": 3,
-    "value": 0.8
+    "value": 1.0
    },
    "vigorousMinutesAvg": {
     "numOfWeeksForIm": 6,
