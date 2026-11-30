@@ -3127,13 +3127,13 @@
     "priority": 1,
     "stale": false,
     "targetValue": 75,
-    "value": 22.0
+    "value": 22.5
    }
   }
  },
  "2026-11-30": {
   "achievable": 52.467414159960065,
-  "age": 53.75075120966582,
+  "age": 53.6130820455069,
   "chrono": 60,
   "components": {
    "bmi": {
@@ -3147,7 +3147,7 @@
    },
    "rhr": {
     "stale": false,
-    "value": 54
+    "value": 53
    },
    "vigorousDaysAvg": {
     "numOfWeeksForIm": 6,
@@ -3163,7 +3163,7 @@
     "priority": 1,
     "stale": false,
     "targetValue": 75,
-    "value": 22.0
+    "value": 22.1
    }
   }
  }
