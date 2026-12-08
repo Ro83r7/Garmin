@@ -2366,10 +2366,17 @@
   "stress": 34
  },
  "2026-12-07": {
-  "im_mod": 10,
+  "im_mod": 12,
   "im_vig": 3,
   "rhr": 53,
-  "steps": 7958,
-  "stress": 26
+  "steps": 8942,
+  "stress": 30
+ },
+ "2026-12-08": {
+  "im_mod": 0,
+  "im_vig": 0,
+  "rhr": 55,
+  "steps": 121,
+  "stress": 28
  }
 }
