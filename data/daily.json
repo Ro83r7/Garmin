@@ -2380,10 +2380,10 @@
   "stress": 32
  },
  "2026-12-09": {
-  "im_mod": 0,
+  "im_mod": 3,
   "im_vig": 2,
   "rhr": 59,
-  "steps": 934,
-  "stress": 39
+  "steps": 5635,
+  "stress": 36
  }
 }
