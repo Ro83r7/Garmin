@@ -2394,10 +2394,10 @@
   "stress": 38
  },
  "2026-12-11": {
-  "im_mod": 0,
-  "im_vig": 0,
-  "rhr": null,
-  "steps": null,
-  "stress": null
+  "im_mod": 17,
+  "im_vig": 6,
+  "rhr": 59,
+  "steps": 6728,
+  "stress": 38
  }
 }
