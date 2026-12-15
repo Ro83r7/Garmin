@@ -2415,10 +2415,17 @@
   "stress": 34
  },
  "2026-12-14": {
-  "im_mod": 5,
-  "im_vig": 3,
+  "im_mod": 55,
+  "im_vig": 21,
   "rhr": 55,
-  "steps": 3736,
-  "stress": 27
+  "steps": 9498,
+  "stress": 39
+ },
+ "2026-12-15": {
+  "im_mod": 0,
+  "im_vig": 0,
+  "rhr": 61,
+  "steps": null,
+  "stress": 67
  }
 }
