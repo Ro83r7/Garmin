@@ -2424,8 +2424,8 @@
  "2026-12-15": {
   "im_mod": 0,
   "im_vig": 0,
-  "rhr": 61,
-  "steps": null,
-  "stress": 67
+  "rhr": 60,
+  "steps": 368,
+  "stress": 43
  }
 }
