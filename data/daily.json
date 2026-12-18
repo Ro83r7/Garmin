@@ -2439,7 +2439,14 @@
   "im_mod": 1,
   "im_vig": 0,
   "rhr": 57,
-  "steps": 2550,
-  "stress": 25
+  "steps": 4612,
+  "stress": 26
+ },
+ "2026-12-18": {
+  "im_mod": 0,
+  "im_vig": 0,
+  "rhr": 61,
+  "steps": 365,
+  "stress": 24
  }
 }
