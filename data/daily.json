@@ -2452,8 +2452,8 @@
  "2026-12-19": {
   "im_mod": 0,
   "im_vig": 0,
-  "rhr": 60,
-  "steps": null,
-  "stress": 34
+  "rhr": 59,
+  "steps": 178,
+  "stress": 33
  }
 }
