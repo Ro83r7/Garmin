@@ -102,6 +102,8 @@ Die Farben der Designs stehen in `site/assets/themes.css`, die Wahl in `site/ass
 
 ## So funktioniert es
 
+Für Laien erklärt, farbig auf 5 Seiten: [docs/Garmin-Dashboard-Architektur.pdf](docs/Garmin-Dashboard-Architektur.pdf) (neu erzeugen mit `python3 docs/build_architektur_pdf.py`).
+
 ```
 GitHub Action (nachts, siehe Zeitplan unten)
   scripts/fetch_garmin.py  →  data/*.json        (Rohdaten, Upsert nach Datum)
