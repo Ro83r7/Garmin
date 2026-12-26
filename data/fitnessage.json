@@ -4066,5 +4066,41 @@
     "value": 27.8
    }
   }
+ },
+ "2026-12-26": {
+  "achievable": 52.467414159960065,
+  "age": 54.10210631698099,
+  "chrono": 60,
+  "components": {
+   "bmi": {
+    "improvementValue": 0.8,
+    "lastMeasurementDate": "2026-12-25",
+    "potentialAge": 54.60353203164425,
+    "priority": 3,
+    "stale": false,
+    "targetValue": 22.0,
+    "value": 22.8
+   },
+   "rhr": {
+    "stale": false,
+    "value": 55
+   },
+   "vigorousDaysAvg": {
+    "numOfWeeksForIm": 6,
+    "potentialAge": 53.36643854371082,
+    "priority": 2,
+    "stale": false,
+    "targetValue": 3,
+    "value": 1.0
+   },
+   "vigorousMinutesAvg": {
+    "numOfWeeksForIm": 6,
+    "potentialAge": 53.36643854371082,
+    "priority": 1,
+    "stale": false,
+    "targetValue": 75,
+    "value": 27.8
+   }
+  }
  }
 }
