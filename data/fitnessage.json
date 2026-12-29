@@ -4177,13 +4177,13 @@
  },
  "2026-12-29": {
   "achievable": 52.467414159960065,
-  "age": 54.10210631698099,
+  "age": 53.57871285371634,
   "chrono": 60,
   "components": {
    "bmi": {
     "improvementValue": 0.8,
     "lastMeasurementDate": "2026-12-25",
-    "potentialAge": 54.60353203164425,
+    "potentialAge": 54.099337018343896,
     "priority": 3,
     "stale": false,
     "targetValue": 22.0,
@@ -4207,7 +4207,7 @@
     "priority": 1,
     "stale": false,
     "targetValue": 75,
-    "value": 27.8
+    "value": 32.8
    }
   }
  }
