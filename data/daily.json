@@ -2527,10 +2527,10 @@
   "stress": 40
  },
  "2026-12-30": {
-  "im_mod": 0,
-  "im_vig": 0,
+  "im_mod": 12,
+  "im_vig": 1,
   "rhr": 56,
-  "steps": 3928,
-  "stress": 30
+  "steps": 10110,
+  "stress": 36
  }
 }
