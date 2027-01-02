@@ -1,1 +1,1 @@
-{"year":2027,"prev_year":2026,"upto":"01.01.","cur":{"runs":0,"km":0,"series":[[1,0.0]]},"prev":{"runs":1,"km":1.7,"series":[[1,1.7]]},"prev_complete":true}
+{"year":2027,"prev_year":2026,"upto":"02.01.","cur":{"runs":0,"km":0,"series":[[1,0.0],[2,0.0]]},"prev":{"runs":1,"km":1.7,"series":[[1,1.7],[2,1.7]]},"prev_complete":true}
