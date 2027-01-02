@@ -1370,5 +1370,12 @@
   "low": 26,
   "status": "UNBALANCED",
   "weekly": 25
+ },
+ "2027-01-02": {
+  "avg": 33,
+  "high": 38,
+  "low": 27,
+  "status": "UNBALANCED",
+  "weekly": 26
  }
 }
